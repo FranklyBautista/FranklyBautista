@@ -26,8 +26,6 @@ A personal finance app built to practice real backend workflows: authentication,
   - Data validation and clean API structure
   - Database migrations and environment configuration
 
-> Repo: *(add link to your Expense Tracker repository here)*
-
 ## What I’m working on now
 - Improving backend architecture and testing practices
 - Building portfolio-ready projects focused on real-world backend patterns
